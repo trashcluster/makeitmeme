@@ -1,0 +1,17 @@
+node_modules
+server/node_modules
+web/node_modules
+server/dist
+web/dist
+data
+.git
+.github
+k8s
+scripts
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.log
+.DS_Store

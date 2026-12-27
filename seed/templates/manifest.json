@@ -1,0 +1,1814 @@
+[
+  {
+    "slug": "drake-hotline-bling",
+    "name": "Drake Hotline Bling",
+    "filename": "drake-hotline-bling.jpg",
+    "width": 1200,
+    "height": 1200,
+    "tags": [
+      "classic",
+      "choice",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.51,
+        "y": 0.03,
+        "width": 0.46,
+        "height": 0.44,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Panel 1 (no)"
+      },
+      {
+        "id": "b2",
+        "x": 0.51,
+        "y": 0.53,
+        "width": 0.46,
+        "height": 0.44,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Panel 2 (yes)"
+      }
+    ]
+  },
+  {
+    "slug": "two-buttons",
+    "name": "Two Buttons",
+    "filename": "two-buttons.jpg",
+    "width": 600,
+    "height": 908,
+    "tags": [
+      "choice",
+      "dilemma",
+      "comic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.08,
+        "y": 0.07,
+        "width": 0.34,
+        "height": 0.15,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Option 1"
+      },
+      {
+        "id": "b2",
+        "x": 0.39,
+        "y": 0.04,
+        "width": 0.34,
+        "height": 0.15,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Option 2"
+      },
+      {
+        "id": "b3",
+        "x": 0.06,
+        "y": 0.8,
+        "width": 0.88,
+        "height": 0.13,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me sweating"
+      }
+    ]
+  },
+  {
+    "slug": "distracted-boyfriend",
+    "name": "Distracted Boyfriend",
+    "filename": "distracted-boyfriend.jpg",
+    "width": 1200,
+    "height": 800,
+    "tags": [
+      "classic",
+      "choice",
+      "comparison"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.06,
+        "y": 0.54,
+        "width": 0.32,
+        "height": 0.24,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "New shiny thing"
+      },
+      {
+        "id": "b2",
+        "x": 0.44,
+        "y": 0.44,
+        "width": 0.26,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me"
+      },
+      {
+        "id": "b3",
+        "x": 0.7,
+        "y": 0.52,
+        "width": 0.27,
+        "height": 0.24,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Responsibilities"
+      }
+    ]
+  },
+  {
+    "slug": "uno-draw-25-cards",
+    "name": "UNO Draw 25 Cards",
+    "filename": "uno-draw-25-cards.jpg",
+    "width": 500,
+    "height": 494,
+    "tags": [
+      "choice",
+      "games",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.1,
+        "y": 0.28,
+        "width": 0.35,
+        "height": 0.24,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Do something simple"
+      },
+      {
+        "id": "b2",
+        "x": 0.54,
+        "y": 0.64,
+        "width": 0.42,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me"
+      }
+    ]
+  },
+  {
+    "slug": "always-has-been",
+    "name": "Always Has Been",
+    "filename": "always-has-been.png",
+    "width": 960,
+    "height": 540,
+    "tags": [
+      "space",
+      "twist",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.34,
+        "y": 0.36,
+        "width": 0.28,
+        "height": 0.13,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Wait, it is all...?"
+      },
+      {
+        "id": "b2",
+        "x": 0.56,
+        "y": 0.04,
+        "width": 0.38,
+        "height": 0.13,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Always has been"
+      }
+    ]
+  },
+  {
+    "slug": "anakin-padme-4-panel",
+    "name": "Anakin Padme 4 Panel",
+    "filename": "anakin-padme-4-panel.png",
+    "width": 768,
+    "height": 768,
+    "tags": [
+      "comic",
+      "twist",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.02,
+        "y": 0.34,
+        "width": 0.46,
+        "height": 0.14,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Statement"
+      },
+      {
+        "id": "b2",
+        "x": 0.52,
+        "y": 0.34,
+        "width": 0.46,
+        "height": 0.14,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Right?"
+      },
+      {
+        "id": "b3",
+        "x": 0.52,
+        "y": 0.83,
+        "width": 0.46,
+        "height": 0.14,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "...Right?"
+      }
+    ]
+  },
+  {
+    "slug": "grus-plan",
+    "name": "Gru's Plan",
+    "filename": "grus-plan.jpg",
+    "width": 700,
+    "height": 449,
+    "tags": [
+      "plan",
+      "comic",
+      "twist"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.28,
+        "y": 0.11,
+        "width": 0.21,
+        "height": 0.36,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Step 1"
+      },
+      {
+        "id": "b2",
+        "x": 0.78,
+        "y": 0.11,
+        "width": 0.21,
+        "height": 0.36,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Step 2"
+      },
+      {
+        "id": "b3",
+        "x": 0.28,
+        "y": 0.6,
+        "width": 0.21,
+        "height": 0.36,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Plot twist"
+      },
+      {
+        "id": "b4",
+        "x": 0.78,
+        "y": 0.6,
+        "width": 0.21,
+        "height": 0.36,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Plot twist"
+      }
+    ]
+  },
+  {
+    "slug": "disaster-girl",
+    "name": "Disaster Girl",
+    "filename": "disaster-girl.jpg",
+    "width": 500,
+    "height": 375,
+    "tags": [
+      "classic",
+      "chaos",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me leaving quietly"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "After causing mild chaos"
+      }
+    ]
+  },
+  {
+    "slug": "left-exit-12-off-ramp",
+    "name": "Left Exit 12 Off Ramp",
+    "filename": "left-exit-12-off-ramp.jpg",
+    "width": 804,
+    "height": 767,
+    "tags": [
+      "choice",
+      "driving",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.24,
+        "y": 0.12,
+        "width": 0.2,
+        "height": 0.14,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Sensible option"
+      },
+      {
+        "id": "b2",
+        "x": 0.48,
+        "y": 0.13,
+        "width": 0.24,
+        "height": 0.16,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Questionable detour"
+      },
+      {
+        "id": "b3",
+        "x": 0.36,
+        "y": 0.72,
+        "width": 0.3,
+        "height": 0.14,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me"
+      }
+    ]
+  },
+  {
+    "slug": "epic-handshake",
+    "name": "Epic Handshake",
+    "filename": "epic-handshake.jpg",
+    "width": 900,
+    "height": 645,
+    "tags": [
+      "agreement",
+      "classic",
+      "friends"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.03,
+        "y": 0.56,
+        "width": 0.28,
+        "height": 0.18,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Side A"
+      },
+      {
+        "id": "b2",
+        "x": 0.68,
+        "y": 0.52,
+        "width": 0.29,
+        "height": 0.18,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Side B"
+      },
+      {
+        "id": "b3",
+        "x": 0.31,
+        "y": 0.18,
+        "width": 0.38,
+        "height": 0.18,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Shared opinion"
+      }
+    ]
+  },
+  {
+    "slug": "running-away-balloon",
+    "name": "Running Away Balloon",
+    "filename": "running-away-balloon.jpg",
+    "width": 761,
+    "height": 1024,
+    "tags": [
+      "comic",
+      "choice",
+      "distraction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.61,
+        "y": 0.12,
+        "width": 0.35,
+        "height": 0.2,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Goal / dream"
+      },
+      {
+        "id": "b2",
+        "x": 0.02,
+        "y": 0.72,
+        "width": 0.26,
+        "height": 0.18,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Distraction"
+      },
+      {
+        "id": "b3",
+        "x": 0.35,
+        "y": 0.65,
+        "width": 0.22,
+        "height": 0.16,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me"
+      }
+    ]
+  },
+  {
+    "slug": "waiting-skeleton",
+    "name": "Waiting Skeleton",
+    "filename": "waiting-skeleton.jpg",
+    "width": 298,
+    "height": 403,
+    "tags": [
+      "classic",
+      "waiting",
+      "patience"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Still waiting for"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "That reply from last Tuesday"
+      }
+    ]
+  },
+  {
+    "slug": "x-x-everywhere",
+    "name": "X, X Everywhere",
+    "filename": "x-x-everywhere.jpg",
+    "width": 2118,
+    "height": 1440,
+    "tags": [
+      "classic",
+      "movies",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Things"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Things everywhere"
+      }
+    ]
+  },
+  {
+    "slug": "change-my-mind",
+    "name": "Change My Mind",
+    "filename": "change-my-mind.jpg",
+    "width": 482,
+    "height": 361,
+    "tags": [
+      "debate",
+      "opinion",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.42,
+        "y": 0.57,
+        "width": 0.46,
+        "height": 0.26,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Unpopular harmless opinion"
+      }
+    ]
+  },
+  {
+    "slug": "woman-yelling-at-cat",
+    "name": "Woman Yelling At Cat",
+    "filename": "woman-yelling-at-cat.jpg",
+    "width": 680,
+    "height": 438,
+    "tags": [
+      "classic",
+      "animals",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.02,
+        "y": 0.03,
+        "width": 0.46,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Person explaining passionately"
+      },
+      {
+        "id": "b2",
+        "x": 0.52,
+        "y": 0.03,
+        "width": 0.46,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Cat unbothered"
+      }
+    ]
+  },
+  {
+    "slug": "trade-offer",
+    "name": "Trade Offer",
+    "filename": "trade-offer.jpg",
+    "width": 607,
+    "height": 794,
+    "tags": [
+      "deal",
+      "comparison",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.03,
+        "y": 0.21,
+        "width": 0.42,
+        "height": 0.24,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "What I receive"
+      },
+      {
+        "id": "b2",
+        "x": 0.55,
+        "y": 0.21,
+        "width": 0.42,
+        "height": 0.24,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "What you receive"
+      }
+    ]
+  },
+  {
+    "slug": "one-does-not-simply",
+    "name": "One Does Not Simply",
+    "filename": "one-does-not-simply.jpg",
+    "width": 568,
+    "height": 335,
+    "tags": [
+      "classic",
+      "movies",
+      "advice"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "One does not simply"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Do the thing on the first try"
+      }
+    ]
+  },
+  {
+    "slug": "mocking-spongebob",
+    "name": "Mocking Spongebob",
+    "filename": "mocking-spongebob.jpg",
+    "width": 502,
+    "height": 353,
+    "tags": [
+      "classic",
+      "sarcasm",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Normal sentence"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "sArCaStIc rEpLy"
+      }
+    ]
+  },
+  {
+    "slug": "you-guys-are-getting-paid",
+    "name": "You Guys are Getting Paid",
+    "filename": "you-guys-are-getting-paid.png",
+    "width": 520,
+    "height": 358,
+    "tags": [
+      "reaction",
+      "comparison",
+      "movies"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.03,
+        "y": 0.02,
+        "width": 0.94,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "When everyone else gets rewards"
+      },
+      {
+        "id": "b2",
+        "x": 0.03,
+        "y": 0.78,
+        "width": 0.94,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Wait, you guys are getting paid?"
+      }
+    ]
+  },
+  {
+    "slug": "is-this-a-pigeon",
+    "name": "Is This A Pigeon",
+    "filename": "is-this-a-pigeon.jpg",
+    "width": 1587,
+    "height": 1425,
+    "tags": [
+      "classic",
+      "anime",
+      "confusion"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.05,
+        "y": 0.52,
+        "width": 0.34,
+        "height": 0.16,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me"
+      },
+      {
+        "id": "b2",
+        "x": 0.68,
+        "y": 0.14,
+        "width": 0.28,
+        "height": 0.18,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Normal thing"
+      },
+      {
+        "id": "b3",
+        "x": 0.06,
+        "y": 0.8,
+        "width": 0.88,
+        "height": 0.16,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Is this a totally wrong conclusion?"
+      }
+    ]
+  },
+  {
+    "slug": "bike-fall",
+    "name": "Bike Fall",
+    "filename": "bike-fall.jpg",
+    "width": 500,
+    "height": 680,
+    "tags": [
+      "comic",
+      "self-own",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.56,
+        "y": 0.07,
+        "width": 0.34,
+        "height": 0.16,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Doing fine"
+      },
+      {
+        "id": "b2",
+        "x": 0.58,
+        "y": 0.42,
+        "width": 0.32,
+        "height": 0.16,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Sabotaging myself"
+      },
+      {
+        "id": "b3",
+        "x": 0.56,
+        "y": 0.74,
+        "width": 0.34,
+        "height": 0.16,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Blaming something else"
+      }
+    ]
+  },
+  {
+    "slug": "ancient-aliens",
+    "name": "Ancient Aliens",
+    "filename": "ancient-aliens.jpg",
+    "width": 500,
+    "height": 437,
+    "tags": [
+      "classic",
+      "reaction",
+      "theory"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "I'm not saying it was..."
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "One suspiciously simple explanation"
+      }
+    ]
+  },
+  {
+    "slug": "squidward-window",
+    "name": "Squidward Window",
+    "filename": "squidward-window.jpg",
+    "width": 598,
+    "height": 420,
+    "tags": [
+      "reaction",
+      "fomo",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.03,
+        "width": 0.92,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Everyone outside having fun"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me watching from indoors"
+      }
+    ]
+  },
+  {
+    "slug": "oprah-you-get-a",
+    "name": "Oprah You Get A",
+    "filename": "oprah-you-get-a.jpg",
+    "width": 620,
+    "height": 465,
+    "tags": [
+      "classic",
+      "celebration",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "You get a thing!"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Everybody gets a thing!"
+      }
+    ]
+  },
+  {
+    "slug": "tuxedo-winnie-the-pooh",
+    "name": "Tuxedo Winnie The Pooh",
+    "filename": "tuxedo-winnie-the-pooh.png",
+    "width": 800,
+    "height": 582,
+    "tags": [
+      "comparison",
+      "upgrade",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.42,
+        "y": 0.04,
+        "width": 0.55,
+        "height": 0.42,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Regular version"
+      },
+      {
+        "id": "b2",
+        "x": 0.42,
+        "y": 0.54,
+        "width": 0.55,
+        "height": 0.42,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Fancy version"
+      }
+    ]
+  },
+  {
+    "slug": "theyre-the-same-picture",
+    "name": "They're The Same Picture",
+    "filename": "theyre-the-same-picture.jpg",
+    "width": 1363,
+    "height": 1524,
+    "tags": [
+      "comparison",
+      "office",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.08,
+        "y": 0.09,
+        "width": 0.39,
+        "height": 0.26,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Picture A"
+      },
+      {
+        "id": "b2",
+        "x": 0.53,
+        "y": 0.12,
+        "width": 0.42,
+        "height": 0.27,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Picture B"
+      }
+    ]
+  },
+  {
+    "slug": "buff-doge-vs-cheems",
+    "name": "Buff Doge vs. Cheems",
+    "filename": "buff-doge-vs-cheems.png",
+    "width": 937,
+    "height": 720,
+    "tags": [
+      "animals",
+      "comparison",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.03,
+        "width": 0.42,
+        "height": 0.1,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Then"
+      },
+      {
+        "id": "b2",
+        "x": 0.54,
+        "y": 0.03,
+        "width": 0.42,
+        "height": 0.1,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Now"
+      },
+      {
+        "id": "b3",
+        "x": 0.04,
+        "y": 0.74,
+        "width": 0.42,
+        "height": 0.22,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "How it used to be"
+      },
+      {
+        "id": "b4",
+        "x": 0.54,
+        "y": 0.74,
+        "width": 0.42,
+        "height": 0.22,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "How it is today"
+      }
+    ]
+  },
+  {
+    "slug": "expanding-brain",
+    "name": "Expanding Brain",
+    "filename": "expanding-brain.jpg",
+    "width": 857,
+    "height": 1202,
+    "tags": [
+      "levels",
+      "escalation",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.02,
+        "y": 0.02,
+        "width": 0.47,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Level 1: Normal"
+      },
+      {
+        "id": "b2",
+        "x": 0.02,
+        "y": 0.27,
+        "width": 0.47,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Level 2: Clever"
+      },
+      {
+        "id": "b3",
+        "x": 0.02,
+        "y": 0.52,
+        "width": 0.47,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Level 3: Bold"
+      },
+      {
+        "id": "b4",
+        "x": 0.02,
+        "y": 0.77,
+        "width": 0.47,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Level 4: Galaxy brain"
+      }
+    ]
+  },
+  {
+    "slug": "this-is-fine",
+    "name": "This Is Fine",
+    "filename": "this-is-fine.jpg",
+    "width": 580,
+    "height": 282,
+    "tags": [
+      "animals",
+      "chaos",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Everything happening at once"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Me: this is fine"
+      }
+    ]
+  },
+  {
+    "slug": "they-dont-know",
+    "name": "They don't know",
+    "filename": "they-dont-know.png",
+    "width": 671,
+    "height": 673,
+    "tags": [
+      "party",
+      "comic",
+      "introvert"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.33,
+        "y": 0.03,
+        "width": 0.64,
+        "height": 0.22,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "They don't know..."
+      }
+    ]
+  },
+  {
+    "slug": "hide-the-pain-harold",
+    "name": "Hide the Pain Harold",
+    "filename": "hide-the-pain-harold.jpg",
+    "width": 480,
+    "height": 601,
+    "tags": [
+      "classic",
+      "reaction",
+      "awkward"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Smiling through it"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Everything is totally under control"
+      }
+    ]
+  },
+  {
+    "slug": "roll-safe-think-about-it",
+    "name": "Roll Safe Think About It",
+    "filename": "roll-safe-think-about-it.jpg",
+    "width": 702,
+    "height": 395,
+    "tags": [
+      "classic",
+      "logic",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Can't mess up"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "If you never start"
+      }
+    ]
+  },
+  {
+    "slug": "monkey-puppet",
+    "name": "Monkey Puppet",
+    "filename": "monkey-puppet.jpg",
+    "width": 923,
+    "height": 768,
+    "tags": [
+      "classic",
+      "awkward",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "When someone asks who did it"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Slowly looking away"
+      }
+    ]
+  },
+  {
+    "slug": "clown-applying-makeup",
+    "name": "Clown Applying Makeup",
+    "filename": "clown-applying-makeup.jpg",
+    "width": 750,
+    "height": 798,
+    "tags": [
+      "levels",
+      "self-own",
+      "escalation"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.02,
+        "y": 0.02,
+        "width": 0.48,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Step 1: Optimism"
+      },
+      {
+        "id": "b2",
+        "x": 0.02,
+        "y": 0.27,
+        "width": 0.48,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Step 2: Excuse"
+      },
+      {
+        "id": "b3",
+        "x": 0.02,
+        "y": 0.52,
+        "width": 0.48,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Step 3: Denial"
+      },
+      {
+        "id": "b4",
+        "x": 0.02,
+        "y": 0.77,
+        "width": 0.48,
+        "height": 0.21,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Step 4: Regret"
+      }
+    ]
+  },
+  {
+    "slug": "boardroom-meeting-suggestion",
+    "name": "Boardroom Meeting Suggestion",
+    "filename": "boardroom-meeting-suggestion.jpg",
+    "width": 500,
+    "height": 649,
+    "tags": [
+      "work",
+      "comic",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.3,
+        "y": 0.02,
+        "width": 0.62,
+        "height": 0.09,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Boss question"
+      },
+      {
+        "id": "b2",
+        "x": 0.03,
+        "y": 0.37,
+        "width": 0.23,
+        "height": 0.07,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Idea 1"
+      },
+      {
+        "id": "b3",
+        "x": 0.32,
+        "y": 0.38,
+        "width": 0.22,
+        "height": 0.07,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Idea 2"
+      },
+      {
+        "id": "b4",
+        "x": 0.59,
+        "y": 0.38,
+        "width": 0.34,
+        "height": 0.08,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Reasonable idea"
+      }
+    ]
+  },
+  {
+    "slug": "panik-kalm-panik",
+    "name": "Panik Kalm Panik",
+    "filename": "panik-kalm-panik.png",
+    "width": 640,
+    "height": 881,
+    "tags": [
+      "reaction",
+      "escalation",
+      "classic"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.03,
+        "y": 0.03,
+        "width": 0.45,
+        "height": 0.27,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Panik"
+      },
+      {
+        "id": "b2",
+        "x": 0.03,
+        "y": 0.36,
+        "width": 0.45,
+        "height": 0.27,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Kalm"
+      },
+      {
+        "id": "b3",
+        "x": 0.03,
+        "y": 0.7,
+        "width": 0.45,
+        "height": 0.27,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Panik!"
+      }
+    ]
+  },
+  {
+    "slug": "surprised-pikachu",
+    "name": "Surprised Pikachu",
+    "filename": "surprised-pikachu.jpg",
+    "width": 1893,
+    "height": 1893,
+    "tags": [
+      "classic",
+      "reaction",
+      "surprise"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.03,
+        "width": 0.92,
+        "height": 0.14,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Predictable choice"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.18,
+        "width": 0.92,
+        "height": 0.14,
+        "align": "center",
+        "color": "#111111",
+        "strokeColor": "#ffffff",
+        "uppercase": false,
+        "placeholder": "Obvious consequence"
+      }
+    ]
+  },
+  {
+    "slug": "futurama-fry",
+    "name": "Futurama Fry",
+    "filename": "futurama-fry.jpg",
+    "width": 552,
+    "height": 414,
+    "tags": [
+      "classic",
+      "suspicion",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Not sure if..."
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Or just really..."
+      }
+    ]
+  },
+  {
+    "slug": "bad-luck-brian",
+    "name": "Bad Luck Brian",
+    "filename": "bad-luck-brian.jpg",
+    "width": 475,
+    "height": 562,
+    "tags": [
+      "classic",
+      "relatable",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Tries something nice"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Instant hilarious setback"
+      }
+    ]
+  },
+  {
+    "slug": "spiderman-pointing",
+    "name": "Spider-Man Pointing",
+    "filename": "spiderman-pointing.jpg",
+    "width": 800,
+    "height": 450,
+    "tags": [
+      "classic",
+      "comparison",
+      "movies"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.1,
+        "y": 0.5,
+        "width": 0.3,
+        "height": 0.16,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Person A"
+      },
+      {
+        "id": "b2",
+        "x": 0.58,
+        "y": 0.5,
+        "width": 0.3,
+        "height": 0.16,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Also Person A"
+      }
+    ]
+  },
+  {
+    "slug": "grandma-finds-the-internet",
+    "name": "Grandma Finds The Internet",
+    "filename": "grandma-finds-the-internet.jpg",
+    "width": 640,
+    "height": 480,
+    "tags": [
+      "classic",
+      "tech",
+      "reaction"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.02,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Opening a new app"
+      },
+      {
+        "id": "b2",
+        "x": 0.04,
+        "y": 0.76,
+        "width": 0.92,
+        "height": 0.22,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Where did all the buttons go?"
+      }
+    ]
+  },
+  {
+    "slug": "three-headed-dragon",
+    "name": "Three-headed Dragon",
+    "filename": "three-headed-dragon.jpg",
+    "width": 680,
+    "height": 544,
+    "tags": [
+      "comparison",
+      "comic",
+      "friends"
+    ],
+    "boxes": [
+      {
+        "id": "b1",
+        "x": 0.04,
+        "y": 0.72,
+        "width": 0.28,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Serious #1"
+      },
+      {
+        "id": "b2",
+        "x": 0.36,
+        "y": 0.72,
+        "width": 0.28,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Serious #2"
+      },
+      {
+        "id": "b3",
+        "x": 0.68,
+        "y": 0.72,
+        "width": 0.28,
+        "height": 0.2,
+        "align": "center",
+        "color": "#ffffff",
+        "strokeColor": "#000000",
+        "uppercase": true,
+        "placeholder": "Goofy #3"
+      }
+    ]
+  }
+]

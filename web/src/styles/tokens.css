@@ -1,0 +1,145 @@
+:root {
+  color-scheme: light dark;
+
+  /* Raw light & dark palette */
+  --bg-light: #f6f4ff;
+  --bg-dark: #100e1b;
+  --surface-light: #ffffff;
+  --surface-dark: #1a172b;
+  --surface-elevated-light: #efeaff;
+  --surface-elevated-dark: #25203c;
+  --surface-muted-light: #f1eff9;
+  --surface-muted-dark: #151224;
+  --border-light: rgba(29, 21, 66, 0.12);
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-strong-light: rgba(29, 21, 66, 0.22);
+  --border-strong-dark: rgba(255, 255, 255, 0.22);
+  --text-light: #18132e;
+  --text-dark: #f4f2ff;
+  --text-muted-light: #5f587c;
+  --text-muted-dark: #a8a0c7;
+
+  --brand-light: #6540ff;
+  --brand-dark: #8c6eff;
+  --brand-hover-light: #522ee8;
+  --brand-hover-dark: #9f86ff;
+  --brand-soft-light: rgba(101, 64, 255, 0.12);
+  --brand-soft-dark: rgba(140, 110, 255, 0.18);
+
+  --danger-light: #dc2647;
+  --danger-dark: #ff5c77;
+  --success-light: #059669;
+  --success-dark: #2dd49c;
+  --warn-light: #d97706;
+  --warn-dark: #fbbf24;
+
+  /* Mode & party accent colors */
+  --accent-violet: #6d4aff;
+  --accent-pink: #ff4d79;
+  --accent-gold: #ffb800;
+  --accent-mint: #00b982;
+  --accent-sky: #0ea5e9;
+
+  /* Fallbacks for browsers without light-dark() */
+  --bg: var(--bg-light);
+  --surface: var(--surface-light);
+  --surface-elevated: var(--surface-elevated-light);
+  --surface-muted: var(--surface-muted-light);
+  --border: var(--border-light);
+  --border-strong: var(--border-strong-light);
+  --text: var(--text-light);
+  --text-muted: var(--text-muted-light);
+  --brand: var(--brand-light);
+  --brand-hover: var(--brand-hover-light);
+  --brand-soft: var(--brand-soft-light);
+  --danger: var(--danger-light);
+  --success: var(--success-light);
+  --warn: var(--warn-light);
+  --scrollbar-track: #ebe7f8;
+  --scrollbar-thumb: #9e96bf;
+
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-meme: 'Anton', Impact, 'Arial Black', sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 2px 8px rgba(17, 12, 46, 0.08);
+  --shadow-md: 0 8px 24px rgba(17, 12, 46, 0.14);
+  --shadow-lg: 0 18px 46px rgba(17, 12, 46, 0.24);
+  --shadow-pop: 0 4px 0 rgba(24, 19, 46, 0.22);
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: var(--bg-dark);
+    --surface: var(--surface-dark);
+    --surface-elevated: var(--surface-elevated-dark);
+    --surface-muted: var(--surface-muted-dark);
+    --border: var(--border-dark);
+    --border-strong: var(--border-strong-dark);
+    --text: var(--text-dark);
+    --text-muted: var(--text-muted-dark);
+    --brand: var(--brand-dark);
+    --brand-hover: var(--brand-hover-dark);
+    --brand-soft: var(--brand-soft-dark);
+    --danger: var(--danger-dark);
+    --success: var(--success-dark);
+    --warn: var(--warn-dark);
+    --scrollbar-track: #1b172d;
+    --scrollbar-thumb: #6f6699;
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 20px 52px rgba(0, 0, 0, 0.55);
+    --shadow-pop: 0 4px 0 rgba(0, 0, 0, 0.45);
+  }
+}
+
+@supports (color: light-dark(white, black)) {
+  :root {
+    --bg: light-dark(var(--bg-light), var(--bg-dark));
+    --surface: light-dark(var(--surface-light), var(--surface-dark));
+    --surface-elevated: light-dark(var(--surface-elevated-light), var(--surface-elevated-dark));
+    --surface-muted: light-dark(var(--surface-muted-light), var(--surface-muted-dark));
+    --border: light-dark(var(--border-light), var(--border-dark));
+    --border-strong: light-dark(var(--border-strong-light), var(--border-strong-dark));
+    --text: light-dark(var(--text-light), var(--text-dark));
+    --text-muted: light-dark(var(--text-muted-light), var(--text-muted-dark));
+    --brand: light-dark(var(--brand-light), var(--brand-dark));
+    --brand-hover: light-dark(var(--brand-hover-light), var(--brand-hover-dark));
+    --brand-soft: light-dark(var(--brand-soft-light), var(--brand-soft-dark));
+    --danger: light-dark(var(--danger-light), var(--danger-dark));
+    --success: light-dark(var(--success-light), var(--success-dark));
+    --warn: light-dark(var(--warn-light), var(--warn-dark));
+    --scrollbar-track: light-dark(#ebe7f8, #1b172d);
+    --scrollbar-thumb: light-dark(#7d74a3, #8f86b8);
+  }
+}
+
+:root {
+  accent-color: var(--brand);
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Blend gracefully with Telegram theme variables when inside Telegram WebView */
+html[data-tg='true'] {
+  --bg: var(--tg-theme-secondary-bg-color, var(--bg));
+  --surface: var(--tg-theme-bg-color, var(--surface));
+  --text: var(--tg-theme-text-color, var(--text));
+  --text-muted: var(--tg-theme-hint-color, var(--text-muted));
+}
+
+html[data-tg-scheme='dark'] {
+  color-scheme: dark;
+}
+
+html[data-tg-scheme='light'] {
+  color-scheme: light;
+}

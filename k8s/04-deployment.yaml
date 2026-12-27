@@ -1,0 +1,65 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: makeitmeme
+  namespace: makeitmeme
+  labels:
+    app.kubernetes.io/name: makeitmeme
+spec:
+  replicas: 1
+  strategy:
+    # Required because Longhorn ReadWriteOnce PVC cannot mount on two pods simultaneously
+    type: Recreate
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: makeitmeme
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: makeitmeme
+    spec:
+      securityContext:
+        fsGroup: 1000
+      containers:
+        - name: makeitmeme
+          image: ghcr.io/trashcluster/makeitmeme:latest
+          imagePullPolicy: Always
+          ports:
+            - name: http
+              containerPort: 3000
+              protocol: TCP
+          envFrom:
+            - configMapRef:
+                name: makeitmeme-config
+            - secretRef:
+                name: makeitmeme-secrets
+          volumeMounts:
+            - name: data
+              mountPath: /data
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              cpu: "1"
+              memory: 1Gi
+          readinessProbe:
+            httpGet:
+              path: /api/health
+              port: http
+            initialDelaySeconds: 5
+            periodSeconds: 10
+            timeoutSeconds: 3
+            failureThreshold: 6
+          livenessProbe:
+            httpGet:
+              path: /api/health
+              port: http
+            initialDelaySeconds: 20
+            periodSeconds: 30
+            timeoutSeconds: 5
+            failureThreshold: 3
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: makeitmeme-data

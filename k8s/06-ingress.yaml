@@ -1,0 +1,26 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: makeitmeme
+  namespace: makeitmeme
+  labels:
+    app.kubernetes.io/name: makeitmeme
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt
+spec:
+  ingressClassName: traefik
+  tls:
+    - hosts:
+        - makeitmeme.iab.lu
+      secretName: makeitmeme-tls
+  rules:
+    - host: makeitmeme.iab.lu
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: makeitmeme
+                port:
+                  number: 80
